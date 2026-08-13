@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Manrope', sans-serif;
+  --color-portfolioBg: #F5F8F3;
+  --color-portfolioSurface: #FFFFFF;
+  --color-portfolioTextPrimary: #111111;
+  --color-portfolioTextSecondary: #6B6B6B;
+  --color-portfolioBorder: #E5E7E3;
+  --color-accentGreenBg: #DDEBDD;
+  --color-accentPurpleBg: #E6DDF8;
+  --color-accentYellowBg: #F3F0A8;
+  --color-accentBlueBg: #DDEBF7;
+  --color-accentGreen: #6FA77A;
+  
+  --border-radius-2xl: 1.25rem;
+  --border-radius-3xl: 1.75rem;
+  --border-radius-4xl: 2.25rem;
+}
+
+body {
+  background-color: var(--color-portfolioBg);
+  color: var(--color-portfolioTextPrimary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body ::selection {
+  background-color: var(--color-accentGreen);
+  color: #ffffff;
+}
+
+/* Accessibility focus outlines */
+*:focus-visible {
+  outline: none;
+  outline: 2px solid var(--color-accentGreen);
+  outline-offset: 2px;
+}
+
+/* Custom styles for layout, custom scrollbar and animations */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-portfolioBg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-accentGreenBg);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accentGreen);
+}
+
+html {
+  scroll-behavior: smooth;
+}
